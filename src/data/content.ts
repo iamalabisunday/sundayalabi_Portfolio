@@ -26,14 +26,16 @@ export type Article = { title: string; date: string; summary: string; url: strin
 export const articles: Article[] = [];
 
 export const sections: { id: string; label: string }[] = [
+  // Same order as the sections on the page (see App.tsx).
   { id: "about", label: "About" },
+  { id: "approach", label: "What I do" },
   { id: "work", label: "Featured work" },
+  { id: "testimonials", label: "Teamwork" },
   { id: "experience", label: "Experience" },
+  { id: "certificates", label: "Certificates" },
   { id: "web", label: "Web design" },
   { id: "shots", label: "UI shots" },
   ...(articles.length ? [{ id: "writing", label: "Writing" }] : []),
-  { id: "testimonials", label: "Teamwork" },
-  { id: "approach", label: "What I do" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -65,18 +67,6 @@ export const caseStudies: CaseStudy[] = [
     repo: "https://github.com/iamalabisunday/space-tourism-website-main",
   },
   {
-    title: "Extension Manager",
-    meta: "Web app · UI",
-    lead: "A dashboard for managing browser extensions",
-    description:
-      "Turn extensions on and off, filter them by status and switch light or dark theme. Every control works from the keyboard.",
-    tags: ["Accessibility", "Dark mode", "Filtering"],
-    image: "/images/extension.webp",
-    url: "https://browser-extension-manager-ui-alpha.vercel.app/",
-    repo: "https://github.com/iamalabisunday/Browser-Extension-Manager-UI",
-    lightMedia: true,
-  },
-  {
     title: "Illustration Portfolio",
     meta: "Web · Client work",
     lead: "A portfolio website for a digital illustrator",
@@ -86,15 +76,14 @@ export const caseStudies: CaseStudy[] = [
     url: "https://david-portfolio-taupe.vercel.app/",
   },
   {
-    title: "Google DeepMind Rebuild",
-    meta: "Web · Layout study",
-    lead: "A detailed rebuild of a complex homepage",
+    title: "Ucomeafrik Travel Blog",
+    meta: "Web · Client work",
+    lead: "A travel blog for a West Africa tour operator",
     description:
-      "An exercise in CSS Grid, typography and spacing, matched closely to the original layout.",
-    tags: ["HTML & CSS", "CSS Grid", "Pixel detail"],
-    image: "/images/deepmind.jpg",
-    url: "https://iamalabisunday.github.io/google-deepmind/",
-    repo: "https://github.com/iamalabisunday/google-deepmind",
+      "Travel guides for Nigeria, Ghana, Benin and Togo, with search, costs, visas and cultural stories.",
+    tags: ["Blog", "Search", "Responsive"],
+    image: "/images/ucomeafrik-blog.jpg",
+    url: "https://ucomeafrik.com/blog",
   },
 ];
 
@@ -115,9 +104,8 @@ export const webProjects: WebProject[] = [
   { title: "Interactive Card Details", tech: "JavaScript", description: "A card form that updates a card preview as you type, with validation", url: "https://interactive-card-details-eight-lake.vercel.app/", ...shot("card-details") },
   { title: "Character Counter", tech: "React", description: "Live character, word and sentence counts with letter density", url: "https://react-charactercounter.vercel.app", ...shot("char-counter") },
   { title: "Cartolinks Task", tech: "Next.js", description: "A creative-tools dashboard with a hero carousel and a grid of generators", url: "https://cartolinks-task.netlify.app/", ...shot("cartolinks") },
-  { title: "React To-Do App", tech: "React", description: "A to-do app with sign-in screens and task management, built with React state", url: "https://stupendous-bunny-d6c5db.netlify.app/", ...shot("react-todo") },
   { title: "Ping — Coming Soon", tech: "JavaScript", description: "A launch page with email capture and clear error states", url: "https://ping-coming-nu.vercel.app", ...shot("ping") },
-  { title: "To-Do List", tech: "JavaScript", description: "A plain JavaScript to-do list that works with DOM events", url: "https://serene-liger-914e29.netlify.app/", ...shot("todo-list") },
+  { title: "Google DeepMind Rebuild", tech: "HTML & CSS", description: "A detailed rebuild of a complex homepage", url: "https://iamalabisunday.github.io/google-deepmind/", image: "/images/deepmind.jpg", mobile: "/images/deepmind.jpg" },
 ];
 
 export type Shot = { title: string; image: string; url: string };
@@ -135,7 +123,6 @@ export const uiDesigns: Shot[] = [
   { title: "NextUI Components", image: "/images/ui/nextui-components.jpg", url: "https://www.behance.net/gallery/201925433/NextUI-Components" },
   { title: "AI Customer Support", image: "/images/ui/ai-support.jpg", url: "https://www.behance.net/gallery/201136729/AI-Customer-Support" },
   { title: "Car Rental App", image: "/images/ui/car-rental.jpg", url: "https://www.behance.net/gallery/201126065/Car-Rental-App" },
-  { title: "DNigerian Made Brand", image: "/images/ui/nigerian-made.jpg", url: "https://www.behance.net/gallery/197125417/DNIGERIAN-MADE-BRAND" },
 ];
 
 /** Screenshots of live builds, mixed into the UI shots wall next to the Behance designs. */
@@ -144,15 +131,28 @@ export const buildShots: Shot[] = [
   { title: "Space Tourism", image: "/images/web/space-tourism.jpg", url: "https://space-tourism-website-main-lyart.vercel.app/" },
   { title: "Space Tourism · Destination", image: "/images/web/space-tourism-destination.jpg", url: "https://space-tourism-website-main-lyart.vercel.app/destination" },
   { title: "Space Tourism · Crew", image: "/images/web/space-tourism-crew.jpg", url: "https://space-tourism-website-main-lyart.vercel.app/crew" },
-  { title: "Extension Manager", image: "/images/web/extension-manager.jpg", url: "https://browser-extension-manager-ui-alpha.vercel.app/" },
   { title: "Illustration Portfolio", image: "/images/web/illustration.jpg", url: "https://david-portfolio-taupe.vercel.app/" },
-  { title: "Google DeepMind Rebuild", image: "/images/deepmind.jpg", url: "https://iamalabisunday.github.io/google-deepmind/" },
 ];
 
-export const stats = [
-  { value: "30+", label: "real-world UI challenges on Frontend Mentor", url: "https://www.frontendmentor.io/profile/iamalabisunday", cta: "Frontend Mentor" },
-  { value: "100+", label: "public GitHub repositories", url: "https://github.com/iamalabisunday", cta: "GitHub" },
-  { value: "4", label: "projects led as Team Lead, across different organisations" },
+export type Certificate = {
+  title: string;
+  issuer: string;
+  date: string;
+  image: string;
+  /** Pixel size of the image, so each card keeps the certificate's shape. */
+  width: number;
+  height: number;
+};
+
+/** Shown in the Certificates section as two scrolling rows. Click a card to view it full size. */
+export const certificates: Certificate[] = [
+  { title: "Certificate of Excellence: UI/UX Design Team Lead", issuer: "Dev and Design", date: "June 2024", image: "/images/certificates/devdesign-excellence.jpg", width: 1600, height: 1236 },
+  { title: "UI/UX Design Intern", issuer: "Pureworker", date: "Aug–Dec 2024", image: "/images/certificates/pureworker-intern.jpg", width: 1600, height: 1202 },
+  { title: "JavaScript in Frontend Development", issuer: "Dev and Design", date: "March 2025", image: "/images/certificates/devdesign-javascript.jpg", width: 1600, height: 1236 },
+  { title: "UI/UX Design Bootcamp", issuer: "Dev and Design", date: "June 2024", image: "/images/certificates/devdesign-uiux.jpg", width: 1600, height: 1236 },
+  { title: "Google IT Support Professional Certificate", issuer: "Google · Coursera", date: "May 2023", image: "/images/certificates/google-it-support.jpg", width: 1600, height: 1235 },
+  { title: "UX Design, Module 1 of 2", issuer: "Upskillist", date: "July 2022", image: "/images/certificates/upskillist-ux-1.jpg", width: 720, height: 502 },
+  { title: "UX Design, Module 2 of 2", issuer: "Upskillist", date: "August 2022", image: "/images/certificates/upskillist-ux-2.jpg", width: 720, height: 509 },
 ];
 
 export const learning = {

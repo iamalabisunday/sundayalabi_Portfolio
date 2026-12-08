@@ -1,5 +1,4 @@
-import { FiArrowUpRight } from "react-icons/fi";
-import { education, experience, learning, stats } from "../data/content";
+import { education, experience, learning } from "../data/content";
 import { Dot, Label, SectionHead, Tag, Tile } from "./ui";
 import Reveal from "./Reveal";
 
@@ -28,28 +27,6 @@ export default function Experience() {
                   ))}
                 </ul>
               </div>
-            </Tile>
-          </Reveal>
-        ))}
-      </div>
-
-      {/* Stats */}
-      <div className="mt-3 grid gap-3 md:grid-cols-3">
-        {stats.map((st, i) => (
-          <Reveal key={st.label} delay={i * 60} className="h-full">
-            <Tile className="flex h-full flex-col p-7">
-              <span className="text-5xl font-medium tracking-tight md:text-6xl">{st.value}</span>
-              <p className="mt-2 text-sm text-dim">{st.label}</p>
-              {st.url && (
-                <a
-                  href={st.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-auto inline-flex w-max items-center gap-1.5 pt-5 text-sm font-medium text-fg/90 transition hover:text-accent"
-                >
-                  {st.cta} <FiArrowUpRight />
-                </a>
-              )}
             </Tile>
           </Reveal>
         ))}

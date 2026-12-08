@@ -3,6 +3,7 @@ import SideNav from "./components/SideNav";
 import About from "./components/About";
 import FeaturedWork from "./components/FeaturedWork";
 import Experience from "./components/Experience";
+import Certificates from "./components/Certificates";
 import WebDesign from "./components/WebDesign";
 import UiShots from "./components/UiShots";
 import Writing from "./components/Writing";
@@ -28,14 +29,16 @@ export default function App() {
           </>
         ) : (
           <>
+            {/* Who I am → what I do → proof (best work, what people say, roles, certificates) → more work → contact */}
             <About />
+            <Approach />
             <FeaturedWork />
+            <Testimonials />
             <Experience />
+            <Certificates />
             <WebDesign />
             <UiShots />
             <Writing />
-            <Testimonials />
-            <Approach />
             <Contact />
           </>
         )}
