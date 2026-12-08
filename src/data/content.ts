@@ -86,15 +86,14 @@ export const caseStudies: CaseStudy[] = [
     url: "https://david-portfolio-taupe.vercel.app/",
   },
   {
-    title: "Google DeepMind Rebuild",
-    meta: "Web · Layout study",
-    lead: "A detailed rebuild of a complex homepage",
+    title: "Ucomeafrik Travel Blog",
+    meta: "Web · Client work",
+    lead: "A travel blog for a West Africa tour operator",
     description:
-      "An exercise in CSS Grid, typography and spacing, matched closely to the original layout.",
-    tags: ["HTML & CSS", "CSS Grid", "Pixel detail"],
-    image: "/images/deepmind.jpg",
-    url: "https://iamalabisunday.github.io/google-deepmind/",
-    repo: "https://github.com/iamalabisunday/google-deepmind",
+      "Travel guides for Nigeria, Ghana, Benin and Togo, with search, costs, visas and cultural stories.",
+    tags: ["Blog", "Search", "Responsive"],
+    image: "/images/ucomeafrik-blog.jpg",
+    url: "https://ucomeafrik.com/blog",
   },
 ];
 
@@ -146,7 +145,6 @@ export const buildShots: Shot[] = [
   { title: "Space Tourism · Crew", image: "/images/web/space-tourism-crew.jpg", url: "https://space-tourism-website-main-lyart.vercel.app/crew" },
   { title: "Extension Manager", image: "/images/web/extension-manager.jpg", url: "https://browser-extension-manager-ui-alpha.vercel.app/" },
   { title: "Illustration Portfolio", image: "/images/web/illustration.jpg", url: "https://david-portfolio-taupe.vercel.app/" },
-  { title: "Google DeepMind Rebuild", image: "/images/deepmind.jpg", url: "https://iamalabisunday.github.io/google-deepmind/" },
 ];
 
 export const stats = [
