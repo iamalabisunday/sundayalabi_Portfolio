@@ -146,6 +146,7 @@ export type Certificate = {
 
 /** Shown in the Certificates section as two scrolling rows. Click a card to view it full size. */
 export const certificates: Certificate[] = [
+  { title: "Recommendation Letter: Software Engineering Intern", issuer: "Traksend", date: "December 2026", image: "/images/certificates/Traksend.jpg", width: 1434, height: 2026 },
   { title: "Certificate of Excellence: UI/UX Design Team Lead", issuer: "Dev and Design", date: "June 2024", image: "/images/certificates/devdesign-excellence.jpg", width: 1600, height: 1236 },
   { title: "UI/UX Design Intern", issuer: "Pureworker", date: "Aug–Dec 2024", image: "/images/certificates/pureworker-intern.jpg", width: 1600, height: 1202 },
   { title: "JavaScript in Frontend Development", issuer: "Dev and Design", date: "March 2025", image: "/images/certificates/devdesign-javascript.jpg", width: 1600, height: 1236 },
